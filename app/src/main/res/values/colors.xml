@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- existing -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- TrustNet design system -->
+    <color name="trust_red">#C62828</color>
+    <color name="trust_red_light">#E53935</color>
+    <color name="trust_red_dark">#8E0000</color>
+    <color name="trust_red_soft">#FDECEC</color>
+    <color name="app_background">#FBF7F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="stroke_soft">#F0E6E1</color>
+    <color name="text_primary">#1F1B24</color>
+    <color name="text_secondary">#6B6570</color>
+    <color name="text_hint">#9A949E</color>
+    <color name="blue_accent">#2F5BEA</color>
+    <color name="blue_soft">#E8EEFE</color>
+    <color name="green_accent">#1E9E5A</color>
+    <color name="green_soft">#E4F6EC</color>
+    <color name="amber_accent">#E98A15</color>
+    <color name="amber_soft">#FFF2DF</color>
+    <color name="purple_accent">#7B4FE0</color>
+    <color name="purple_soft">#EFE9FD</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_12">#1FFFFFFF</color>
+    <color name="ripple_red">#33C62828</color>
+</resources>
